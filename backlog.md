@@ -1,29 +1,47 @@
 # Reading Backlog
 
-- [ ] [Neural Networks: Zero to Hero](https://karpathy.ai/zero-to-hero.html) — Andrej Karpathy
-- [ ] [Transformers & Deep Learning Series](https://www.youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi) — 3Blue1Brown
-- [ ] [Attention Is All You Need](https://arxiv.org/abs/1706.03762) — Vaswani et al.
-- [ ] [The Illustrated Transformer](https://jalammar.github.io/illustrated-transformer/) — Jay Alammar
-- [ ] [The Bitter Lesson](http://www.incompleteideas.net/IncIdeas/BitterLesson.html) — Rich Sutton
-- [ ] [Language Models are Few-Shot Learners (GPT-3)](https://arxiv.org/abs/2005.14165) — Brown et al.
-- [ ] [Training Compute-Optimal Large Language Models (Chinchilla)](https://arxiv.org/abs/2203.15556) — Hoffmann et al.
-- [ ] [Ilya Sutskever's 30-Paper Reading List](https://github.com/dzyim/ilya-sutskever-recommended-reading)
-- [ ] [nanoGPT](https://github.com/karpathy/nanoGPT) — Andrej Karpathy
+- [ ] [Making Deep Learning Go Brrrr From First Principles](https://horace.io/brrr_intro.html) — Horace He
+- [ ] [Transformer Inference Arithmetic](https://kipply.github.io/blog/transformer-inference-arithmetic/) — kipply
+- [ ] [All About Transformer Inference (How to Scale Your Model)](https://jax-ml.github.io/scaling-book/inference/) — Google DeepMind
+- [ ] [Mastering LLM Techniques: Inference Optimization](https://developer.nvidia.com/blog/mastering-llm-techniques-inference-optimization/) — NVIDIA
+- [ ] [LLM Inference Performance Engineering: Best Practices](https://www.databricks.com/blog/llm-inference-performance-engineering-best-practices) — Databricks
+- [ ] [Efficient Memory Management for LLM Serving with PagedAttention (vLLM)](https://arxiv.org/abs/2309.06180) — Kwon et al.
+- [ ] [Orca: A Distributed Serving System for Transformer-Based Generative Models](https://www.usenix.org/conference/osdi22/presentation/yu) — Yu et al.
+- [ ] [FlashAttention](https://arxiv.org/abs/2205.14135) — Tri Dao et al.
+- [ ] [Flash-Decoding for Long-Context Inference](https://crfm.stanford.edu/2023/10/12/flashdecoding.html) — Tri Dao et al.
+- [ ] [SGLang: Efficient Execution of Structured Language Model Programs](https://arxiv.org/abs/2312.07104) — Zheng et al.
+- [ ] [Taming Throughput-Latency Tradeoff in LLM Inference with Sarathi-Serve](https://arxiv.org/abs/2403.02310) — Agrawal et al.
+- [ ] [DistServe: Disaggregating Prefill and Decoding for Goodput-optimized LLM Serving](https://arxiv.org/abs/2401.09670) — Zhong et al.
+- [ ] [Fast Inference from Transformers via Speculative Decoding](https://arxiv.org/abs/2211.17192) — Leviathan et al.
+- [ ] [AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration](https://arxiv.org/abs/2306.00978) — Lin et al.
+- [ ] [SmoothQuant: Accurate and Efficient Post-Training Quantization for LLMs](https://arxiv.org/abs/2211.10438) — Xiao et al.
+- [ ] [GQA: Training Generalized Multi-Query Transformer Models](https://arxiv.org/abs/2305.13245) — Ainslie et al.
+- [ ] [DeepSeek-V3 Technical Report](https://arxiv.org/abs/2412.19437) — DeepSeek-AI
+- [ ] [Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism](https://arxiv.org/abs/1909.08053) — Shoeybi et al.
+- [ ] [GPU MODE Lectures](https://github.com/gpu-mode/lectures) — GPU MODE
+- [ ] [Programming Massively Parallel Processors](https://shop.elsevier.com/books/programming-massively-parallel-processors/hwu/978-0-443-43900-1) — Hwu, Kirk & El Hajj
 - [ ] [llm.c](https://github.com/karpathy/llm.c) — Andrej Karpathy
 - [ ] [CS336: Language Modeling from Scratch](https://cs336.stanford.edu/) — Stanford
-- [ ] [FlashAttention](https://arxiv.org/abs/2205.14135) — Tri Dao et al.
-- [ ] [Efficient Memory Management for LLM Serving with PagedAttention (vLLM)](https://arxiv.org/abs/2309.06180) — Kwon et al.
+- [ ] [Attention Is All You Need](https://arxiv.org/abs/1706.03762) — Vaswani et al.
+- [ ] [nanoGPT](https://github.com/karpathy/nanoGPT) — Andrej Karpathy
+- [ ] [The Illustrated Transformer](https://jalammar.github.io/illustrated-transformer/) — Jay Alammar
+- [ ] [Transformers & Deep Learning Series](https://www.youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi) — 3Blue1Brown
+- [ ] [Neural Networks: Zero to Hero](https://karpathy.ai/zero-to-hero.html) — Andrej Karpathy
 - [ ] [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) — Edward Hu et al.
+- [ ] [DeepSeek-R1 Technical Report](https://arxiv.org/abs/2501.12948) — DeepSeek-AI
+- [ ] [Training Compute-Optimal Large Language Models (Chinchilla)](https://arxiv.org/abs/2203.15556) — Hoffmann et al.
+- [ ] [Language Models are Few-Shot Learners (GPT-3)](https://arxiv.org/abs/2005.14165) — Brown et al.
+- [ ] [The Bitter Lesson](http://www.incompleteideas.net/IncIdeas/BitterLesson.html) — Rich Sutton
+- [ ] [Ilya Sutskever's 30-Paper Reading List](https://github.com/dzyim/ilya-sutskever-recommended-reading)
+- [ ] [AI Engineering](https://www.oreilly.com/library/view/ai-engineering/9781098166298/) — Chip Huyen
+- [ ] [Patterns for Building LLM-based Systems & Products](https://eugeneyan.com/writing/llm-patterns) — Eugene Yan
 - [ ] [InstructGPT (RLHF)](https://arxiv.org/abs/2203.02155) — OpenAI
 - [ ] [Direct Preference Optimization (DPO)](https://arxiv.org/abs/2305.18290) — Rafailov et al.
-- [ ] [DeepSeek-R1 Technical Report](https://arxiv.org/abs/2501.12948) — DeepSeek-AI
+- [ ] [Your AI Product Needs Evals](https://hamel.dev/blog/posts/evals/index.html) — Hamel Husain
+- [ ] [Effective Context Engineering for AI Agents](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents) — Anthropic
+- [ ] [Building Effective Agents](https://www.anthropic.com/research/building-effective-agents) — Anthropic
 - [ ] [LLM Powered Autonomous Agents](https://lilianweng.github.io/posts/2023-06-23-agent/) — Lilian Weng
 - [ ] [ReAct: Synergizing Reasoning and Acting in Language Models](https://arxiv.org/abs/2210.03629) — Yao et al.
-- [ ] [Building Effective Agents](https://www.anthropic.com/research/building-effective-agents) — Anthropic
-- [ ] [Effective Context Engineering for AI Agents](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents) — Anthropic
 - [ ] [Model Context Protocol (MCP) Specification](https://modelcontextprotocol.io/specification/latest)
 - [ ] [SWE-bench](https://arxiv.org/abs/2310.06770) — Jimenez et al.
 - [ ] [SWE-agent](https://arxiv.org/abs/2405.15793) — Yang et al.
-- [ ] [Your AI Product Needs Evals](https://hamel.dev/blog/posts/evals/index.html) — Hamel Husain
-- [ ] [Patterns for Building LLM-based Systems & Products](https://eugeneyan.com/writing/llm-patterns) — Eugene Yan
-- [ ] [AI Engineering](https://www.oreilly.com/library/view/ai-engineering/9781098166298/) — Chip Huyen
